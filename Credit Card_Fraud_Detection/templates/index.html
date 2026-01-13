@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💳 Fraud Detection</h1>
+        <form action="/predict" method="post">
+            <input type="text" name="amount" placeholder="Transaction Amount" required>
+            <button type="submit">Check Fraud</button>
+        </form>
+
+        {% if result %}
+            <h2>{{ result }}</h2>
+        {% endif %}
+    </div>
+</body>
+</html>
